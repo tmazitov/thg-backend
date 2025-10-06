@@ -1,7 +1,7 @@
-from sqlmodel import SQLModel, Field, Session, create_engine, select
 
-# --- Define a model ---
-class User(SQLModel, table=True):
-    id: Optional[int] = Field(default=None, primary_key=True)
+class User:
     name: str
     age: int
+    def __init__(self, name:str, age:int):
+        self.age = age
+        self.name = name
